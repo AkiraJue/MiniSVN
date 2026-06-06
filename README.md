@@ -1,0 +1,2 @@
+# MiniSVN
+osx gui svn
