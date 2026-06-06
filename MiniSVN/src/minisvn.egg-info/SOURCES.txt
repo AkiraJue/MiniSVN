@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/minisvn/__init__.py
+src/minisvn/__main__.py
+src/minisvn/cli.py
+src/minisvn/errors.py
+src/minisvn/gui.py
+src/minisvn/svn_client.py
+src/minisvn/web_gui.py
+src/minisvn.egg-info/PKG-INFO
+src/minisvn.egg-info/SOURCES.txt
+src/minisvn.egg-info/dependency_links.txt
+src/minisvn.egg-info/entry_points.txt
+src/minisvn.egg-info/top_level.txt
+tests/test_svn_client.py

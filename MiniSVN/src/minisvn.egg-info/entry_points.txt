@@ -1,0 +1,4 @@
+[console_scripts]
+minisvn = minisvn.gui:main
+minisvn-cli = minisvn.cli:main
+minisvn-gui = minisvn.gui:main
